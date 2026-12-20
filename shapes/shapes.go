@@ -65,10 +65,10 @@ func (t Triangle) Perimeter() float64 {
 
 func Run() {
 	list := []Shape{
-		Rectangle{Width: 3, Height: 4},
-		Circle{Radius: 1},
-		Square{Side: 2},
-		Triangle{SideA: 3, SideB: 4, SideC: 5},
+		Rectangle{Width: 1, Height: 2},
+		Circle{Radius: 3},
+		Square{Side: 6},
+		Triangle{SideA: 5, SideB: 6, SideC: 7},
 	}
 	fmt.Println("\nShapes")
 	for _, s := range list {
